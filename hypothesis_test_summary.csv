@@ -1,0 +1,10 @@
+Insight,Test Used,Statistic,p-value,Significant (p<0.05)
+Language share shift over years,Chi-Square,742660661.89,0.00000,True
+Movies vs TV Series viewership,Mann-Whitney U,5279154.50,0.00000,True
+Seasonality across months,One-Way ANOVA,4.07,0.00001,True
+Runtime vs viewership (linear),Pearson Correlation,0.303,0.00000,True
+Runtime vs viewership (monotonic),Spearman Correlation,0.508,0.00000,True
+Peak rank vs longevity,Spearman Correlation,-0.754,0.00000,True
+YoY viewership growth trend,Linear Regression,-1026362857,0.70758,False
+Runtime bin vs longevity,One-Way ANOVA,18.69,0.00000,True
+Content type vs language association,Chi-Square,38.88,0.00000,True
